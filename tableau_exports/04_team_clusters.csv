@@ -1,0 +1,38 @@
+Team,AvgGoalsScored,AvgGoalsConceded,TotalCleanSheets,prediction,ClusterLabel
+Leeds,1.468,1.351,33,0,Elite Defences
+Arsenal,2.125,0.877,175,1,High-Scoring
+Man City,2.099,0.914,163,1,High-Scoring
+Bolton,1.33,1.244,62,0,Elite Defences
+Birmingham,1.218,1.053,41,3,Relegation Zone
+Chelsea,2.092,0.799,199,1,High-Scoring
+Fulham,1.333,1.274,91,3,Relegation Zone
+Burnley,1.054,1.284,43,2,Mid-Table
+Wolves,1.201,1.416,38,2,Mid-Table
+Derby,0.965,1.632,14,2,Mid-Table
+Leicester,1.463,1.263,66,3,Relegation Zone
+Tottenham,1.814,1.022,151,1,High-Scoring
+West Ham,1.441,1.304,106,3,Relegation Zone
+Blackburn,1.383,1.144,65,0,Elite Defences
+Norwich,1.2,1.523,32,3,Relegation Zone
+Reading,1.246,1.368,17,3,Relegation Zone
+Watford,1.186,1.519,33,2,Mid-Table
+QPR,1.053,1.351,14,3,Relegation Zone
+Swansea,1.346,1.278,45,3,Relegation Zone
+Bournemouth,1.432,1.558,22,2,Mid-Table
+Everton,1.568,1.094,144,3,Relegation Zone
+Portsmouth,1.383,1.195,34,0,Elite Defences
+Wigan,1.112,1.414,43,3,Relegation Zone
+Sheffield United,1.053,1.105,17,2,Mid-Table
+Hull,1.126,1.526,23,3,Relegation Zone
+Stoke,1.305,1.121,62,2,Mid-Table
+Charlton,1.346,1.338,41,3,Relegation Zone
+Newcastle,1.455,1.226,110,3,Relegation Zone
+Southampton,1.404,1.227,93,3,Relegation Zone
+West Brom,1.194,1.462,68,3,Relegation Zone
+Brighton,1.033,1.326,26,2,Mid-Table
+Liverpool,2.019,0.766,192,1,High-Scoring
+Sunderland,1.083,1.263,78,2,Mid-Table
+Man United,2.089,0.783,194,1,High-Scoring
+Middlesbrough,1.321,1.221,58,3,Relegation Zone
+Aston Villa,1.266,1.185,114,3,Relegation Zone
+Crystal Palace,1.128,1.262,58,2,Mid-Table
